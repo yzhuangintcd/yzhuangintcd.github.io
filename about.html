@@ -3,70 +3,133 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>About Me</title>
-        <link rel="stylesheet" href="global.css">
-        <link rel="stylesheet" href="about.css">
-        <script src="https://kit.fontawesome.com/3facf2c060.js"
-            crossorigin="anonymous"></script>
+        <title>About Yuchen Zhuang</title>
+        <meta name="description" content="Experience, education, skills and awards of Yuchen Zhuang, software engineer and MSc Computer Science student at Trinity College Dublin.">
+        <link rel="icon" type="image/gif" href="Images/PikachuFavicon.gif">
+
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link
-            href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-            rel="stylesheet">
-    </head>
-    <body>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <script src="https://kit.fontawesome.com/3facf2c060.js" crossorigin="anonymous"></script>
 
-        <!-- Navbar injected by components.js -->
+        <link rel="stylesheet" href="css/tokens.css">
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/components.css">
+        <link rel="stylesheet" href="css/pages.css">
+    </head>
+
+    <body>
         <div id="navbar-placeholder"></div>
 
-        <!-- Hero Section -->
-        <div class="main">
-            <div class="main__container">
-                <div class="main__content">
-                    <h1>Who am I?</h1>
-                    <p>
-                        An aspired computer science student currently
-                        attends Trinity College Dublin
-                    </p>
-                    <p>
-                        An exchange student in the
-                        National University of Singapore from August to December
-                        2024
-                    </p>
-                    <br>
-                    <h2>Experiences</h2>
+        <main id="main">
 
-                    <p>
-                        I am currently interning on watsonx Assistant & watsonx
-                        Orchestrate IBM
-                    </p>
-                    <p>
-                        In the summer of 2025, I worked on the Window Servicing
-                        and Delivery Team at Microsoft.
-                    </p>
-                    <p>
-                        During my second and third year in university, I have
-                        had the pleasure to work with IBM and Toast on some
-                        school projects!
-                    </p>
-                    <p>
-                        I have partipated in both HackIreland and HackEurope! At
-                        HackEurope I build Intelliview with some very cool
-                        people!
-                    </p>
-
+            <section class="hero hero--inner">
+                <div class="wrap hero__inner">
+                    <div>
+                        <h1 class="hero__title">Who am I?</h1>
+                        <p class="hero__lede">
+                            I'm Yuchen, though most people call me Paddy. I study computer
+                            science at Trinity College Dublin, where I finished my degree with
+                            First Class Honours and am now doing the MSc.
+                        </p>
+                        <p class="hero__lede">
+                            Along the way I spent a semester at the National University of
+                            Singapore, interned at Microsoft and IBM, and learned that I like
+                            the unglamorous parts of software: migrations, tests, tooling and
+                            the docs nobody else wants to write.
+                        </p>
+                        <div class="btn-row">
+                            <a class="btn" href="CV.pdf" target="_blank" rel="noopener">Download my CV</a>
+                            <a class="btn btn--ghost" href="contact.html">Get in touch</a>
+                        </div>
+                    </div>
+                    <div class="hero__theo">
+                        <p class="theo-note" aria-hidden="true">he's alright, i guess</p>
+                        <div class="theo-spot">
+                            <theo-dog fluid size="7" lines="He feeds me. Five stars.|Ask me about his tests.|I was there for the React 18 migration.|Woof."></theo-dog>
+                            <span class="theo-spot__rug" aria-hidden="true"></span>
+                        </div>
+                    </div>
                 </div>
-                <div class="main__img--container">
-                    <img src="Images/pic4.svg" alt="javascript pic"
-                        id="main__img">
-                </div>
-            </div>
-        </div>
+            </section>
 
-        <!-- Footer injected by components.js -->
+            <!-- Experience -->
+            <span class="pixel-edge pixel-edge--paper" aria-hidden="true"></span>
+            <section class="section section--paper" id="experience" aria-labelledby="exp-title">
+                <div class="wrap">
+                    <div class="section__head">
+                        <div>
+                            <h2 class="section__title" id="exp-title">Experience</h2>
+                            <p class="section__intro">Three teams, three very different codebases.</p>
+                        </div>
+                    </div>
+                    <div class="roles" data-render="experience-full"></div>
+                </div>
+            </section>
+
+            <!-- Education + off the clock -->
+            <section class="section" id="education">
+                <div class="wrap split">
+                    <div>
+                        <div class="section__head">
+                            <h2 class="section__title">Education</h2>
+                        </div>
+                        <div data-render="education"></div>
+                    </div>
+                    <div>
+                        <div class="section__head">
+                            <h2 class="section__title">Off the clock</h2>
+                        </div>
+                        <ul class="offclock" role="list">
+                            <li>
+                                <i class="fa-solid fa-basketball" aria-hidden="true"></i>
+                                <p><strong>Basketball.</strong> The basketball in the old logo was never decoration. My TikTok is mostly hoops.</p>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-laptop-code" aria-hidden="true"></i>
+                                <p><strong>Hackathons.</strong> HackIreland, then HackEurope 2026, where we built <a class="text-link" href="projects.html#intelliview">Intelliview</a>.</p>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-earth-asia" aria-hidden="true"></i>
+                                <p><strong>Singapore.</strong> An exchange semester at the National University of Singapore, August to December 2024.</p>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-paw" aria-hidden="true"></i>
+                                <p><strong>Theo.</strong> Hand-drawn, pixel by pixel. He has his own <a class="text-link" href="https://github.com/yzhuangintcd/yzhuangintcd.github.io/blob/main/js/theo/sprite.js" target="_blank" rel="noopener">source file</a>.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills -->
+            <span class="pixel-edge pixel-edge--paper" aria-hidden="true"></span>
+            <section class="section section--paper" id="skills" aria-labelledby="skills-title">
+                <div class="wrap">
+                    <div class="section__head">
+                        <h2 class="section__title" id="skills-title">Skills</h2>
+                    </div>
+                    <div data-render="skills"></div>
+                </div>
+            </section>
+
+            <!-- Awards -->
+            <section class="section" id="awards" aria-labelledby="awards-title">
+                <div class="wrap">
+                    <div class="section__head">
+                        <h2 class="section__title" id="awards-title">Awards</h2>
+                    </div>
+                    <div data-render="awards"></div>
+                </div>
+            </section>
+
+        </main>
+
         <div id="footer-placeholder"></div>
 
-        <script src="components.js"></script>
-
+        <script src="js/data.js"></script>
+        <script src="js/theo/sprite.js"></script>
+        <script src="js/theo/theo.js"></script>
+        <script src="js/site.js"></script>
     </body>
 </html>

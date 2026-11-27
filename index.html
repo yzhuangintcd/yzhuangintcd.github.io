@@ -3,79 +3,123 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>YuChen Zhuang - CS Student</title>
+        <title>Yuchen Zhuang, software engineer</title>
+        <meta name="description" content="Yuchen Zhuang: MSc Computer Science student at Trinity College Dublin, previously a software intern at IBM and Microsoft. Also home of Theo, a pixel-art dog.">
+        <meta property="og:title" content="Yuchen Zhuang">
+        <meta property="og:description" content="Software engineer, MSc student at Trinity College Dublin, owner of one pixel-art dog.">
         <link rel="icon" type="image/gif" href="Images/PikachuFavicon.gif">
-        <link rel="stylesheet" href="global.css">
-        <link rel="stylesheet" href="index.css">
-        <script src="https://kit.fontawesome.com/3facf2c060.js"
-            crossorigin="anonymous"></script>
+
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link
-            href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-            rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <script src="https://kit.fontawesome.com/3facf2c060.js" crossorigin="anonymous"></script>
+
+        <link rel="stylesheet" href="css/tokens.css">
+        <link rel="stylesheet" href="css/base.css">
+        <link rel="stylesheet" href="css/components.css">
+        <link rel="stylesheet" href="css/pages.css">
     </head>
 
     <body>
-
-        <!-- Navbar injected by components.js -->
         <div id="navbar-placeholder"></div>
 
-        <!-- Hero Section -->
-        <div class="main">
-            <div class="main__container">
+        <main id="main">
 
-                <div class="main__content">
-                    <h1>Yuchen Zhuang</h1>
-                    <p id="typing-animation">CS Student from Trinity College
-                        Dublin<span id="cursor-stale">|</span></p>
-                    <button class="main__btn" id="theoBtn" type="button">
-                        <span class="main__btn-text">Say Hello to Theo!</span>
-                    </button>
+            <!-- Hero -->
+            <section class="hero hero--home">
+                <div class="wrap hero__inner">
+                    <div>
+                        <h1 class="hero__title">Yuchen Zhuang</h1>
+                        <p class="typed" aria-live="off">
+                            <span id="typed-text">MSc Computer Science student at Trinity College Dublin</span><span class="typed__cursor" aria-hidden="true"></span>
+                        </p>
+                        <p class="hero__lede">
+                            I build front ends, APIs and the tooling around them. I've shipped
+                            to IBM Cloud every month on the watsonx team, built build-recovery
+                            APIs for Windows at Microsoft, and recently made an AI interviewer
+                            at HackEurope.
+                        </p>
+                        <div class="btn-row">
+                            <button class="btn" id="theoBtn" type="button" aria-pressed="false">Say hello to Theo!</button>
+                            <a class="btn btn--ghost" href="CV.pdf" target="_blank" rel="noopener">Download my CV</a>
+                        </div>
+                    </div>
+
+                    <div class="hero__theo">
+                        <p class="theo-note" aria-hidden="true">
+                            this is Theo. go on, pet him
+                            <svg class="theo-note__arrow" viewBox="0 0 64 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 6 C 24 4, 40 12, 50 32" />
+                                <path d="M40 28 L 51 34 L 55 22" />
+                            </svg>
+                        </p>
+                        <div class="theo-spot">
+                            <theo-dog id="heroTheo" fluid size="10"></theo-dog>
+                            <span class="theo-spot__rug" aria-hidden="true"></span>
+                        </div>
+                        <p class="hero__pets" id="petCount" aria-live="polite"></p>
+                    </div>
                 </div>
 
-                <div class="golden_theo"></div>
-
-            </div>
-        </div>
-
-        <!-- Experiences Section -->
-        <div class="services">
-            <h1>Experiences</h1>
-            <div class="services__container">
-
-                <div class="services__card">
-                    <h2>Software Development Intern</h2>
-                    <p>Microsoft</p>
-                    <button id="MicrosoftBtn"
-                        onclick="window.location.href='about.html'">Find out
-                        more</button>
+                <div class="wrap">
+                    <ul class="now" role="list" style="margin-top: clamp(3rem, 7vw, 5rem);">
+                        <li>
+                            <p class="now__label">Studying</p>
+                            <p class="now__value">MSc Computer Science, Trinity College Dublin</p>
+                        </li>
+                        <li>
+                            <p class="now__label">Most recently</p>
+                            <p class="now__value">Software Developer Intern, IBM watsonx</p>
+                        </li>
+                        <li>
+                            <p class="now__label">Latest build</p>
+                            <p class="now__value"><a class="text-link" href="#featured">Intelliview</a>, at HackEurope 2026</p>
+                        </li>
+                    </ul>
                 </div>
+            </section>
 
-                <div class="services__card">
-                    <h2>Software Development Engineer</h2>
-                    <p>IBM</p>
-                    <button id="CodeCraftBtn"
-                        onclick="window.location.href='about.html'">Find out
-                        more</button>
+            <!-- Experience -->
+            <span class="pixel-edge pixel-edge--paper" aria-hidden="true"></span>
+            <section class="section section--paper" aria-labelledby="exp-title">
+                <div class="wrap">
+                    <div class="section__head">
+                        <h2 class="section__title" id="exp-title">Experience</h2>
+                        <a class="text-link" href="about.html#experience">Full experience</a>
+                    </div>
+                    <div data-render="experience-summary"></div>
                 </div>
+            </section>
 
-                <div class="services__card">
-                    <h2>Project Coordinator</h2>
-                    <p>Toast Post</p>
-                    <button id="ToastPostBtn"
-                        onclick="window.location.href='about.html'">Find out
-                        more</button>
+            <!-- Featured project -->
+            <section class="section" id="featured" aria-labelledby="feat-title">
+                <div class="wrap">
+                    <div class="section__head">
+                        <h2 class="section__title" id="feat-title">Latest project</h2>
+                    </div>
+                    <div data-render="project-featured"></div>
                 </div>
+            </section>
 
-            </div>
-        </div>
+            <!-- Awards -->
+            <span class="pixel-edge pixel-edge--paper" aria-hidden="true"></span>
+            <section class="section section--paper" aria-labelledby="awards-title">
+                <div class="wrap">
+                    <div class="section__head">
+                        <h2 class="section__title" id="awards-title">Awards</h2>
+                    </div>
+                    <div data-render="awards"></div>
+                </div>
+            </section>
 
-        <!-- Footer injected by components.js -->
+        </main>
+
         <div id="footer-placeholder"></div>
 
-        <script src="components.js"></script>
-        <script src="index.js"></script>
-
+        <script src="js/data.js"></script>
+        <script src="js/theo/sprite.js"></script>
+        <script src="js/theo/theo.js"></script>
+        <script src="js/site.js"></script>
+        <script src="js/home.js"></script>
     </body>
 </html>

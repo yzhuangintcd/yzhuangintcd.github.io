@@ -1,0 +1,537 @@
+/* ==========================================================================
+   pages.css — Page-level sections (hero, about, projects, contact, 404)
+   ========================================================================== */
+
+/* ========== HERO (all pages) ========== */
+
+.hero {
+    padding-block: clamp(3rem, 8vw, 5.5rem) clamp(2.5rem, 6vw, 4rem);
+}
+
+.hero__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+    align-items: end;
+    gap: 2rem 3rem;
+}
+
+.hero__title {
+    font-size: var(--step-5);
+    font-weight: 700;
+    line-height: 0.95;
+    letter-spacing: -0.03em;
+}
+
+.hero__lede {
+    max-width: 34rem;
+    margin-top: 1.5rem;
+    font-size: var(--step-1);
+    line-height: 1.5;
+}
+
+.hero .btn-row {
+    margin-top: 2rem;
+}
+
+/* typed line under the name */
+.typed {
+    min-height: 1.3em;
+    margin-top: 1rem;
+    font-size: var(--step-2);
+    font-weight: 500;
+    color: var(--espresso);
+}
+
+.typed__cursor {
+    display: inline-block;
+    width: 0.5em;
+    height: 0.9em;
+    margin-left: 0.1em;
+    vertical-align: -0.08em;
+    background: var(--ink);
+    animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* Theo's corner of the hero */
+.hero__theo {
+    position: relative;
+    justify-self: center;
+    display: grid;
+    justify-items: center;
+}
+
+.hero__theo theo-dog {
+    display: block;
+    width: clamp(170px, 26vw, 310px);
+}
+
+.hero__theo .theo-note {
+    justify-self: start;
+    display: flex;
+    align-items: flex-end;
+    gap: 0.25rem;
+    margin: 0 0 3.5rem -2rem;
+}
+
+.hero__theo .theo-note__arrow {
+    transform: translateY(1.4rem);
+}
+
+.hero__pets {
+    min-height: 1.6em;
+    margin-top: 0.9rem;
+    font-family: var(--hand);
+    font-size: var(--step-1);
+    font-weight: 600;
+    color: var(--espresso);
+}
+
+/* Smaller Theo on inner pages */
+.hero--inner .hero__theo theo-dog {
+    width: clamp(140px, 18vw, 217px);
+}
+
+@media (max-width: 760px) {
+    .hero__inner {
+        grid-template-columns: 1fr;
+    }
+
+    .hero__theo {
+        order: -1;
+        justify-self: start;
+    }
+
+    .hero__theo .theo-note {
+        margin: 0 0 1rem 0;
+    }
+
+    .hero__theo .theo-note__arrow {
+        display: none;
+    }
+
+    .typed {
+        min-height: 2.6em;
+    }
+
+    .hero--home .hero__theo {
+        order: 1;
+        justify-self: center;
+        margin-top: 2.5rem;
+    }
+}
+
+/* ========== HOME: NOW ========== */
+
+.now {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem 3rem;
+    list-style: none;
+    padding-block: 1.5rem;
+    border-block: var(--px) solid var(--ink);
+}
+
+.now__label {
+    font-size: var(--step--1);
+    font-weight: 500;
+    color: var(--espresso);
+}
+
+.now__value {
+    font-size: var(--step-1);
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+@media (max-width: 760px) {
+    .now {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========== HOME: FEATURED PROJECT ========== */
+
+.feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 2.5rem 4rem;
+    align-items: center;
+}
+
+.feature__img {
+    aspect-ratio: 4 / 3;
+}
+
+.feature__when,
+.project__when {
+    font-size: var(--step--1);
+    font-weight: 500;
+    color: var(--espresso);
+}
+
+.feature__title {
+    margin-top: 0.3rem;
+    font-size: var(--step-4);
+    font-weight: 700;
+}
+
+.feature__blurb {
+    margin: 0.4rem 0 1rem;
+    font-size: var(--step-1);
+    font-weight: 400;
+}
+
+.feature .btn-row {
+    margin-top: 1.75rem;
+}
+
+@media (max-width: 760px) {
+    .feature {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========== AWARDS ========== */
+
+.awards {
+    display: grid;
+    border-top: var(--px) solid var(--ink);
+}
+
+.award {
+    display: grid;
+    grid-template-columns: 9rem 1fr;
+    gap: 0.25rem 2.5rem;
+    padding-block: 1.5rem;
+    border-bottom: var(--px) solid var(--ink);
+}
+
+.award__year {
+    font-size: var(--step-3);
+    font-weight: 700;
+    line-height: 1;
+    color: var(--espresso);
+}
+
+.award__title {
+    font-size: var(--step-1);
+    margin-bottom: 0.25rem;
+}
+
+@media (max-width: 640px) {
+    .award {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========== ABOUT: ROLES ========== */
+
+.roles {
+    display: grid;
+    gap: clamp(3rem, 6vw, 4.5rem);
+}
+
+.role {
+    display: grid;
+    grid-template-columns: 15rem minmax(0, 1fr) 12rem;
+    gap: 1.5rem 3rem;
+    align-items: start;
+}
+
+.role__date {
+    font-size: var(--step--1);
+    font-weight: 500;
+    color: var(--espresso);
+}
+
+.role__company {
+    margin-top: 0.2rem;
+    font-size: var(--step-3);
+    font-weight: 700;
+}
+
+.role__title {
+    margin-top: 0.4rem;
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+.role__team {
+    margin-top: 0.2rem;
+    color: var(--espresso);
+    line-height: 1.35;
+}
+
+.role__points {
+    display: grid;
+    gap: 0.7rem;
+    margin-bottom: 1.25rem;
+    padding: 0;
+    list-style: none;
+}
+
+/* square pixel bullets */
+.role__points li {
+    position: relative;
+    padding-left: 1.4rem;
+}
+
+.role__points li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 8px;
+    height: 8px;
+    background: var(--fur-shade);
+}
+
+.role__img {
+    aspect-ratio: 1;
+}
+
+@media (max-width: 960px) {
+    .role {
+        grid-template-columns: 13rem minmax(0, 1fr);
+    }
+
+    .role__img {
+        display: none;
+    }
+}
+
+@media (max-width: 640px) {
+    .role {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========== ABOUT: SKILLS ========== */
+
+.skills {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.skills__group {
+    display: grid;
+    grid-template-columns: 15rem 1fr;
+    gap: 0.5rem 3rem;
+}
+
+.skills dt {
+    font-weight: 500;
+}
+
+@media (max-width: 640px) {
+    .skills__group {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========== ABOUT: TWO-COLUMN SPLIT ========== */
+
+.split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 3rem 4rem;
+}
+
+@media (max-width: 860px) {
+    .split {
+        grid-template-columns: 1fr;
+    }
+}
+
+.offclock {
+    display: grid;
+    gap: 1rem;
+    list-style: none;
+}
+
+.offclock li {
+    display: grid;
+    grid-template-columns: 2rem 1fr;
+    gap: 0.75rem;
+}
+
+.offclock i {
+    padding-top: 0.3rem;
+    font-size: 1.2rem;
+    color: var(--espresso);
+}
+
+/* ========== PROJECTS ========== */
+
+.filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.filter__btn {
+    padding: 0.45rem 1.1rem;
+    border: 0;
+    background: transparent;
+    box-shadow: inset 0 0 0 var(--px) var(--ink);
+    font: 400 var(--step-0) / 1.2 var(--font);
+    color: var(--ink);
+    cursor: pointer;
+}
+
+.filter__btn:hover {
+    background: var(--paper);
+}
+
+.filter__btn[aria-pressed="true"] {
+    background: var(--ink);
+    color: var(--paper);
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3.5rem 3rem;
+}
+
+.project {
+    display: grid;
+    align-content: start;
+    gap: 1.25rem;
+}
+
+.project[hidden] {
+    display: none;
+}
+
+.project__img {
+    aspect-ratio: 16 / 10;
+}
+
+.project__img--theo {
+    display: grid;
+    place-items: center;
+    background: var(--sand-deep);
+}
+
+.project__title {
+    margin-top: 0.2rem;
+    font-size: var(--step-3);
+    font-weight: 700;
+}
+
+.project__blurb {
+    margin: 0.3rem 0 0.75rem;
+    font-size: var(--step-1);
+    font-weight: 400;
+    line-height: 1.35;
+}
+
+.project__text > p:not([class]) {
+    max-width: 36rem;
+    margin-bottom: 1rem;
+}
+
+.project__links {
+    margin-top: 1.25rem;
+}
+
+/* Featured project spans the full row, image beside text */
+.project--featured {
+    grid-column: 1 / -1;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    align-items: center;
+    gap: 2rem 3.5rem;
+}
+
+.project--featured .project__img {
+    aspect-ratio: 4 / 3;
+}
+
+.project--featured .project__title {
+    font-size: var(--step-4);
+}
+
+@media (max-width: 760px) {
+
+    .projects,
+    .project--featured {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========== CONTACT ========== */
+
+.contact-list {
+    display: grid;
+    border-top: var(--px) solid var(--ink);
+}
+
+.contact-item {
+    display: grid;
+    grid-template-columns: 2.5rem 1fr auto;
+    align-items: center;
+    gap: 1rem;
+    padding-block: 1.25rem;
+    border-bottom: var(--px) solid var(--ink);
+}
+
+.contact-item > i {
+    font-size: 1.5rem;
+    color: var(--espresso);
+}
+
+.contact-item h3 {
+    font-size: var(--step--1);
+    font-weight: 500;
+    color: var(--espresso);
+}
+
+.contact-item .text-link {
+    font-size: var(--step-1);
+    word-break: break-word;
+}
+
+@media (max-width: 520px) {
+    .contact-item {
+        grid-template-columns: 2rem 1fr;
+    }
+
+    .contact-item .btn {
+        grid-column: 2;
+        justify-self: start;
+    }
+}
+
+/* ========== 404 ========== */
+
+.lost {
+    min-height: calc(100vh - var(--nav-h) - 12rem);
+    display: grid;
+    place-items: center;
+    text-align: center;
+    padding-block: 4rem;
+}
+
+.lost theo-dog {
+    display: block;
+    width: 186px;
+    margin: 4rem auto 1.5rem;
+}
+
+.lost p {
+    margin: 0.75rem auto 2rem;
+    max-width: 30rem;
+    font-size: var(--step-1);
+}
+
+.lost .btn-row {
+    justify-content: center;
+}
