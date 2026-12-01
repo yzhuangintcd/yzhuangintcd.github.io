@@ -136,7 +136,7 @@ window.SITE_DATA = {
       year: "2026",
       title: "HackEurope",
       detail:
-        "Built Intelliview at Europe's largest student hackathon, alongside 1,000+ students across Dublin, Stockholm and Paris.",
+        "Co-Built Intelliview at Europe's largest student hackathon, alongside 1,000+ students across Dublin, Stockholm and Paris.",
     },
     {
       year: "2025",
