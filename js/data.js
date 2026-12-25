@@ -218,12 +218,33 @@ window.SITE_DATA = {
   // `status` (optional) shows a note, e.g. for projects no longer maintained
   projects: [
     {
+      id: "llm-pricing",
+      title: "LLM API pricing",
+      kind: "University",
+      when: "2026, MSc Data Visualisation",
+      image: "Images/llm-pricing.jpg",
+      featured: true,
+      blurb: "What AI models cost, and who sells them cheapest.",
+      description:
+        "An interactive chart of 3,196 chat-model listings, tracked weekly from September 2023 to September 2026. More capable models cost more, but the seller matters too: the dearest listing of gpt-oss-120b is 27 times the price of the cheapest. Click any dot to compare sellers, or drag across the weeks to filter. Best on a laptop screen.",
+      tags: ["Python", "Altair", "Vega-Lite", "Pandas"],
+      links: [
+        {
+          label: "Explore the chart",
+          url: "https://yzhuangintcd.github.io/Data-Visualisation-Assignment-3/",
+        },
+        {
+          label: "View code on GitHub",
+          url: "https://github.com/yzhuangintcd/Data-Visualisation-Assignment-3",
+        },
+      ],
+    },
+    {
       id: "intelliview",
       title: "Intelliview",
       kind: "Hackathon",
       when: "HackEurope 2026",
       image: "Images/pic7.jpg",
-      featured: true,
       blurb: "AI-powered interviews for hiring teams.",
       status:
         "No longer in development. The dashboard is still up, but some features have stopped working.",
