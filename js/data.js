@@ -218,12 +218,31 @@ window.SITE_DATA = {
   // `status` (optional) shows a note, e.g. for projects no longer maintained
   projects: [
     {
+      id: "number-tag",
+      title: "Number Tag",
+      kind: "Personal",
+      when: "In progress",
+      image: "Images/number-tag.jpg",
+      featured: true,
+      blurb: "Read their number before they read yours.",
+      status:
+        "I'm working on this one right now, so expect it to change. The first load can take a minute while the server wakes up.",
+      description:
+        "A 3D multiplayer tag game that runs in the browser. Everyone has a 4-digit number over their head: write someone's down in the right order and they're out. Up to 10 players on three maps, with bots to fill the empty places. The server decides every move, so nobody can peek at a number they shouldn't see. You'll need a keyboard and mouse.",
+      tags: ["TypeScript", "Three.js", "WebSockets", "Node.js", "Vite"],
+      links: [
+        {
+          label: "Play the game",
+          url: "https://number-tag.onrender.com/r/XATGB",
+        },
+      ],
+    },
+    {
       id: "llm-pricing",
       title: "LLM API pricing",
       kind: "University",
       when: "2026, MSc Data Visualisation",
       image: "Images/llm-pricing.jpg",
-      featured: true,
       blurb: "What AI models cost, and who sells them cheapest.",
       description:
         "An interactive chart of 3,196 chat-model listings, tracked weekly from September 2023 to September 2026. More capable models cost more, but the seller matters too: the dearest listing of gpt-oss-120b is 27 times the price of the cheapest. Click any dot to compare sellers, or drag across the weeks to filter. Best on a laptop screen.",
