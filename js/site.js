@@ -121,6 +121,8 @@
     p.status
       ? `<p class="status"><span class="status__dot" aria-hidden="true"></span>${esc(p.status)}</p>`
       : "";
+  const myPart = (p) =>
+    p.myPart ? `<p class="my-part"><strong>My part:</strong> ${esc(p.myPart)}</p>` : "";
   const links = (arr, cls = "btn btn--small") =>
     arr
       .map(
@@ -220,6 +222,7 @@
             <h3 class="feature__title">${esc(p.title)}</h3>
             <p class="feature__blurb">${esc(p.blurb)}</p>
             <p>${esc(p.description)}</p>
+            ${myPart(p)}
             ${status(p)}
             <div class="btn-row">${links(p.links, "btn")}<a class="btn btn--ghost" href="projects.html">See all projects</a></div>
           </div>
@@ -248,6 +251,7 @@
                 <h3 class="project__title">${esc(p.title)}</h3>
                 <p class="project__blurb">${esc(p.blurb)}</p>
                 <p>${esc(p.description)}</p>
+                ${myPart(p)}
                 ${status(p)}
                 ${chips(p.tags)}
                 ${p.links.length ? `<div class="btn-row project__links">${links(p.links)}</div>` : ""}

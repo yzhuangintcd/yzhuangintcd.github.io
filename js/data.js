@@ -215,6 +215,7 @@ window.SITE_DATA = {
   ],
 
   // `kind` drives the filter on the Projects page
+  // `myPart` (optional) says what I did on a team project
   // `status` (optional) shows a note, e.g. for projects no longer maintained
   projects: [
     {
@@ -228,7 +229,7 @@ window.SITE_DATA = {
       status:
         "I'm working on this one right now, so expect it to change. The first load can take a minute while the server wakes up.",
       description:
-        "A 3D multiplayer tag game that runs in the browser. Everyone has a 4-digit number over their head: write someone's down in the right order and they're out. Up to 10 players on three maps, with bots to fill the empty places. The server decides every move, so nobody can peek at a number they shouldn't see. You'll need a keyboard and mouse.",
+        "A 3D multiplayer tag game that runs in the browser. Everyone has a 4-digit number over their head: write someone's down in the right order and they're out. Up to 10 players on three maps, with bots to fill the empty places. WebSockets keep everyone in sync. The server decides every move, so nobody can peek at a number they shouldn't see. You'll need a keyboard and mouse.",
       tags: ["TypeScript", "Three.js", "WebSockets", "Node.js", "Vite"],
       links: [
         {
@@ -269,7 +270,9 @@ window.SITE_DATA = {
         "No longer in development. The dashboard is still up, but some features have stopped working.",
       description:
         "A company sets out what a role needs (each quality marked critical, important or nice to have) along with its culture and values, then sends a candidate an interview link. An AI interviewer runs the conversation, and the answers land in a dashboard for the hiring team to review.",
-      tags: ["AI", "Hiring", "Hackathon build"],
+      myPart:
+        "I wrote the main interview logic, including how long it runs and what it asks. I also connected the Claude API and ElevenLabs, and set up the Vercel deployment.",
+      tags: ["Claude API", "ElevenLabs", "Vercel", "Hackathon build"],
       links: [
         {
           label: "Open the dashboard",
@@ -285,9 +288,11 @@ window.SITE_DATA = {
       image: "Images/pic11.jpg",
       blurb: "Made by coders, for coders.",
       description:
-        "Our second-year software engineering project for IBM, which won the 2024 Software Engineering Industry Award.",
+        "A web app where developers can use several AI models to analyse, complete, generate and translate code. It was our second-year project with IBM, and it won the 2024 Software Engineering Industry Award.",
+      myPart:
+        "I worked mainly on the front end: the home page and its animations, and the code submission page, where you type code or drop in a file. I also connected sign-up and login to the backend.",
       status: "Demo retired. The code is still on GitHub.",
-      tags: ["Industry project", "Award winner"],
+      tags: ["React", "Flask", "Industry project", "Award winner"],
       links: [
         {
           label: "View code on GitHub",

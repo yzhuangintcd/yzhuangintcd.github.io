@@ -439,6 +439,15 @@
     margin-bottom: 1rem;
 }
 
+.my-part {
+    max-width: 36rem;
+    margin-bottom: 1rem;
+}
+
+.my-part strong {
+    font-weight: 500;
+}
+
 .project__links {
     margin-top: 1.25rem;
 }
